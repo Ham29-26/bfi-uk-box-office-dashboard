@@ -35,7 +35,7 @@ async function populateMovieMetadataManual() {
         // );
 
         const response = await fetch(
-            `https://api.themoviedb.org/3/search/movie?query=${encodeURIComponent("O.M: Operation Mole")}&primary_release_year=2026`,
+            `https://api.themoviedb.org/3/search/movie?query=${encodeURIComponent("Andrew Lloyd Webber's Starlight Express: Live On-Stage")}&primary_release_year=2026`,
             {
                 headers: {
                     Authorization: `Bearer ${process.env.TMDB_ACCESS_TOKEN}`
@@ -86,7 +86,7 @@ async function populateMovieMetadataManual() {
                 releaseDate, 
                 synopsis, 
                 originalLanguage,
-                284
+                291
             ]);
 
             rowsUpdated += updateResult.rowCount;
